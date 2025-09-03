@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Das Barac-Keller-Matratzen-Phänomen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <!-- Logo oder Symbol hier (z.B. ein stilisiertes Buch oder Mikroskop-Icon) -->
+            🔬
+        </div>
+        <h1>Das Barac-Keller-Matratzen-Phänomen</h1>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p>Das Barac-Keller-Matratzen-Phänomen stellt ein bisher unerforschtes Ereignis dar. Um der Frage nachzugehen, wie es zu dieser kontinuierlichen Materialakkumulation kommt – und ob daraus womöglich ein praktischer Nutzen abgeleitet werden kann – wurde diese Plattform ins Leben gerufen. Alle Interessierten sind eingeladen, ihre Feldnotizen und visuelle Beweise im Kommentarfeld zu hinterlassen.</p>
+            <button id="info-button" class="info-button">Mehr Informationen</button>
+        </section>
+
+        <section class="comments-section">
+            <h2>Feldnotizen & Beobachtungen</h2>
+            <form id="comment-form">
+                <input type="text" id="comment-name" placeholder="Ihr Name / Pseudonym" required>
+                <textarea id="comment-text" placeholder="Ihre Beobachtungen und Feldnotizen" required></textarea>
+                <input type="file" id="comment-image" accept="image/*">
+                <button type="submit">Kommentar absenden</button>
+            </form>
+
+            <div id="comments-list">
+                <!-- Kommentare werden hier dynamisch eingefügt -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Barac Research Collective, 2025</p>
+    </footer>
+
+    <div id="info-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Wichtiger Hinweis</h2>
+            <p>Aus technischen Gründen können die Kommentare, Texte und hochgeladenen Dateien nicht dauerhaft gespeichert werden. Die Einträge sind nur lokal sichtbar und gehen beim Neuladen der Seite verloren.</p>
+            <button class="modal-ok-button">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
